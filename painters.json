@@ -1,6 +1,6 @@
 {
   "source": "Wikidata (CC0)",
-  "count": 16851,
+  "count": 16861,
   "painters": [
     {
       "name": "A. Boulanger",
@@ -312,6 +312,12 @@
       "name": "Abraham Pincas",
       "wikidata": "https://www.wikidata.org/wiki/Q28864990",
       "wikipedia": "https://fr.wikipedia.org/wiki/Abraham_Pincas",
+      "website": ""
+    },
+    {
+      "name": "Abraham Weinbaum",
+      "wikidata": "https://www.wikidata.org/wiki/Q4105996",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -1613,7 +1619,7 @@
     {
       "name": "Adèle Jarry de Mancy",
       "wikidata": "https://www.wikidata.org/wiki/Q104986326",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Ad%C3%A8le_Jarry_de_Mancy",
       "website": ""
     },
     {
@@ -2373,6 +2379,12 @@
       "website": ""
     },
     {
+      "name": "Albert Anatole Lambron des Piltières",
+      "wikidata": "https://www.wikidata.org/wiki/Q70780067",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Albert André",
       "wikidata": "https://www.wikidata.org/wiki/Q2830918",
       "wikipedia": "https://fr.wikipedia.org/wiki/Albert_Andr%C3%A9",
@@ -2739,12 +2751,6 @@
       "website": ""
     },
     {
-      "name": "Albert Georges-Sauvage",
-      "wikidata": "https://www.wikidata.org/wiki/Q95483914",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Georges_Sauvage",
-      "website": ""
-    },
-    {
       "name": "Albert Gervais",
       "wikidata": "https://www.wikidata.org/wiki/Q2831200",
       "wikipedia": "https://fr.wikipedia.org/wiki/Albert_Gervais_(m%C3%A9decin)",
@@ -2855,12 +2861,6 @@
     {
       "name": "Albert Kieffer",
       "wikidata": "https://www.wikidata.org/wiki/Q134290270",
-      "wikipedia": "",
-      "website": ""
-    },
-    {
-      "name": "Albert Lambron des Piltières",
-      "wikidata": "https://www.wikidata.org/wiki/Q70780067",
       "wikipedia": "",
       "website": ""
     },
@@ -3000,6 +3000,12 @@
       "name": "Albert Matignon",
       "wikidata": "https://www.wikidata.org/wiki/Q15970968",
       "wikipedia": "https://fr.wikipedia.org/wiki/Albert_Matignon",
+      "website": ""
+    },
+    {
+      "name": "Albert Mille",
+      "wikidata": "https://www.wikidata.org/wiki/Q141927529",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -6093,6 +6099,12 @@
       "website": ""
     },
     {
+      "name": "Alphonse Riballier",
+      "wikidata": "https://www.wikidata.org/wiki/Q141896346",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Alphonse Ricodeau",
       "wikidata": "https://www.wikidata.org/wiki/Q62061887",
       "wikipedia": "",
@@ -6420,6 +6432,12 @@
       "name": "Amédée de La Patellière",
       "wikidata": "https://www.wikidata.org/wiki/Q5673455",
       "wikipedia": "https://fr.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_de_La_Patelli%C3%A8re",
+      "website": ""
+    },
+    {
+      "name": "Amédée Doumenjou",
+      "wikidata": "https://www.wikidata.org/wiki/Q117289441",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -8717,7 +8735,7 @@
     {
       "name": "Annabelle d'Huart",
       "wikidata": "https://www.wikidata.org/wiki/Q105713724",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Annabelle_d%27Huart",
       "website": ""
     },
     {
@@ -8859,12 +8877,6 @@
       "website": ""
     },
     {
-      "name": "Anne Marie Brauge",
-      "wikidata": "https://www.wikidata.org/wiki/Q113499317",
-      "wikipedia": "",
-      "website": ""
-    },
-    {
       "name": "Anne Poirier",
       "wikidata": "https://www.wikidata.org/wiki/Q17399229",
       "wikipedia": "",
@@ -8874,7 +8886,7 @@
       "name": "Anne Poitrenaud",
       "wikidata": "https://www.wikidata.org/wiki/Q137543358",
       "wikipedia": "",
-      "website": "https://www.annepoitrenaud.com/"
+      "website": "https://www.annepoitrenaud.com/en"
     },
     {
       "name": "Anne Slacik",
@@ -8928,6 +8940,12 @@
       "name": "Anne-Marie Bernay",
       "wikidata": "https://www.wikidata.org/wiki/Q54881672",
       "wikipedia": "https://fr.wikipedia.org/wiki/Anne-Marie_Bernay",
+      "website": ""
+    },
+    {
+      "name": "Anne-Marie Brauge",
+      "wikidata": "https://www.wikidata.org/wiki/Q113499317",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -11145,6 +11163,12 @@
       "website": ""
     },
     {
+      "name": "Arthur Edmond Guillez",
+      "wikidata": "https://www.wikidata.org/wiki/Q110213495",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Arthur Fillon",
       "wikidata": "https://www.wikidata.org/wiki/Q52150948",
       "wikipedia": "",
@@ -11343,7 +11367,7 @@
       "website": ""
     },
     {
-      "name": "Aude De Kerros",
+      "name": "Aude de Kerros",
       "wikidata": "https://www.wikidata.org/wiki/Q2870711",
       "wikipedia": "https://fr.wikipedia.org/wiki/Aude_de_Kerros",
       "website": "http://www.audedekerros.fr/"
@@ -11880,6 +11904,12 @@
       "name": "Auguste Gaspard Louis Desnoyers",
       "wikidata": "https://www.wikidata.org/wiki/Q319594",
       "wikipedia": "https://fr.wikipedia.org/wiki/Auguste_Gaspard_Louis_Desnoyers",
+      "website": ""
+    },
+    {
+      "name": "Auguste Gendron",
+      "wikidata": "https://www.wikidata.org/wiki/Q3056831",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Auguste_Gendron",
       "website": ""
     },
     {
@@ -15861,6 +15891,18 @@
       "website": ""
     },
     {
+      "name": "Charles Amable Lenoir",
+      "wikidata": "https://www.wikidata.org/wiki/Q4258652",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Amable_Lenoir",
+      "website": ""
+    },
+    {
+      "name": "Charles Amédée Philippe van Loo",
+      "wikidata": "https://www.wikidata.org/wiki/Q128954",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Am%C3%A9d%C3%A9e_Philippe_van_Loo",
+      "website": ""
+    },
+    {
       "name": "Charles Ancelin",
       "wikidata": "https://www.wikidata.org/wiki/Q57271589",
       "wikipedia": "",
@@ -16485,12 +16527,6 @@
       "website": ""
     },
     {
-      "name": "Charles de Thierry",
-      "wikidata": "https://www.wikidata.org/wiki/Q1065772",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Charles_de_Thierry",
-      "website": ""
-    },
-    {
       "name": "Charles de Tournemine",
       "wikidata": "https://www.wikidata.org/wiki/Q2960711",
       "wikipedia": "https://fr.wikipedia.org/wiki/Charles_de_Tournemine",
@@ -16842,6 +16878,12 @@
       "name": "Charles François Muller",
       "wikidata": "https://www.wikidata.org/wiki/Q48028768",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Charles François Nivard",
+      "wikidata": "https://www.wikidata.org/wiki/Q20961775",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Charles-Fran%C3%A7ois_Nivard",
       "website": ""
     },
     {
@@ -18189,6 +18231,12 @@
       "website": ""
     },
     {
+      "name": "Charles Thierry",
+      "wikidata": "https://www.wikidata.org/wiki/Q1065772",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Charles_de_Thierry",
+      "website": ""
+    },
+    {
       "name": "Charles Thorin",
       "wikidata": "https://www.wikidata.org/wiki/Q123314575",
       "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Thorin",
@@ -18423,18 +18471,6 @@
       "website": ""
     },
     {
-      "name": "Charles-Amable Lenoir",
-      "wikidata": "https://www.wikidata.org/wiki/Q4258652",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Amable_Lenoir",
-      "website": ""
-    },
-    {
-      "name": "Charles-Amédée-Philippe van Loo",
-      "wikidata": "https://www.wikidata.org/wiki/Q128954",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Am%C3%A9d%C3%A9e_Philippe_van_Loo",
-      "website": ""
-    },
-    {
       "name": "Charles-André Malardot",
       "wikidata": "https://www.wikidata.org/wiki/Q2957935",
       "wikipedia": "https://fr.wikipedia.org/wiki/Charles-Andr%C3%A9_Malardot",
@@ -18570,12 +18606,6 @@
       "name": "Charles-François Marchal",
       "wikidata": "https://www.wikidata.org/wiki/Q16538493",
       "wikipedia": "https://fr.wikipedia.org/wiki/Charles-Fran%C3%A7ois_Marchal",
-      "website": ""
-    },
-    {
-      "name": "Charles-François Nivard",
-      "wikidata": "https://www.wikidata.org/wiki/Q20961775",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Charles-Fran%C3%A7ois_Nivard",
       "website": ""
     },
     {
@@ -18930,12 +18960,6 @@
       "name": "Charles-Théodore Bichet",
       "wikidata": "https://www.wikidata.org/wiki/Q52119826",
       "wikipedia": "https://fr.wikipedia.org/wiki/Charles-Th%C3%A9odore_Bichet",
-      "website": ""
-    },
-    {
-      "name": "Charles-Théodore Frère",
-      "wikidata": "https://www.wikidata.org/wiki/Q323928",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Charles-Th%C3%A9odore_Fr%C3%A8re",
       "website": ""
     },
     {
@@ -21113,6 +21137,12 @@
     {
       "name": "Clemens Spengler",
       "wikidata": "https://www.wikidata.org/wiki/Q95246094",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Clement Mayan",
+      "wikidata": "https://www.wikidata.org/wiki/Q55284519",
       "wikipedia": "",
       "website": ""
     },
@@ -23421,7 +23451,7 @@
       "website": "http://www.dinadanish.com/"
     },
     {
-      "name": "Dinu-Alexandre Grigoresco",
+      "name": "Dinu Grigoresco",
       "wikidata": "https://www.wikidata.org/wiki/Q18214551",
       "wikipedia": "https://fr.wikipedia.org/wiki/Dinu-Alexandre_Grigoresco",
       "website": ""
@@ -23787,12 +23817,6 @@
       "website": "http://www.dorothee-selz.com/"
     },
     {
-      "name": "Doumenjou",
-      "wikidata": "https://www.wikidata.org/wiki/Q117289441",
-      "wikipedia": "",
-      "website": ""
-    },
-    {
       "name": "Drian",
       "wikidata": "https://www.wikidata.org/wiki/Q3039428",
       "wikipedia": "https://fr.wikipedia.org/wiki/Drian",
@@ -23958,12 +23982,6 @@
       "name": "E. Bastide",
       "wikidata": "https://www.wikidata.org/wiki/Q123938134",
       "wikipedia": "",
-      "website": ""
-    },
-    {
-      "name": "E. Charle Lucas",
-      "wikidata": "https://www.wikidata.org/wiki/Q15556367",
-      "wikipedia": "https://fr.wikipedia.org/wiki/E._Charle_Lucas",
       "website": ""
     },
     {
@@ -24663,12 +24681,6 @@
       "website": ""
     },
     {
-      "name": "Edouard Fer",
-      "wikidata": "https://www.wikidata.org/wiki/Q27902922",
-      "wikipedia": "",
-      "website": ""
-    },
-    {
       "name": "Edouard Gentils-Camby",
       "wikidata": "https://www.wikidata.org/wiki/Q21162382",
       "wikipedia": "",
@@ -25161,12 +25173,6 @@
       "website": ""
     },
     {
-      "name": "Emile Voillard",
-      "wikidata": "https://www.wikidata.org/wiki/Q135703740",
-      "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89mile_Voillard",
-      "website": ""
-    },
-    {
       "name": "Emile-Etienne Esbens",
       "wikidata": "https://www.wikidata.org/wiki/Q43130027",
       "wikipedia": "",
@@ -25188,12 +25194,6 @@
       "name": "Emilie d'Ursel",
       "wikidata": "https://www.wikidata.org/wiki/Q19591243",
       "wikipedia": "",
-      "website": ""
-    },
-    {
-      "name": "Emilie Desjeux",
-      "wikidata": "https://www.wikidata.org/wiki/Q286679",
-      "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89milie_Desjeux",
       "website": ""
     },
     {
@@ -25332,6 +25332,12 @@
       "name": "Emmanuel Coulange Lautrec",
       "wikidata": "https://www.wikidata.org/wiki/Q52149802",
       "wikipedia": "https://fr.wikipedia.org/wiki/Emmanuel_Coulange-Lautrec",
+      "website": ""
+    },
+    {
+      "name": "Emmanuel Damoye",
+      "wikidata": "https://www.wikidata.org/wiki/Q7192198",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Emmanuel_Damoye",
       "website": ""
     },
     {
@@ -25668,12 +25674,6 @@
       "name": "Ernest Appert",
       "wikidata": "https://www.wikidata.org/wiki/Q97382271",
       "wikipedia": "",
-      "website": ""
-    },
-    {
-      "name": "Ernest Augustin Gendron",
-      "wikidata": "https://www.wikidata.org/wiki/Q3056831",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Auguste_Gendron",
       "website": ""
     },
     {
@@ -26620,13 +26620,13 @@
     },
     {
       "name": "Eugène Burgat",
-      "wikidata": "https://www.wikidata.org/wiki/Q104387343",
+      "wikidata": "https://www.wikidata.org/wiki/Q110017569",
       "wikipedia": "",
       "website": ""
     },
     {
       "name": "Eugène Burgat",
-      "wikidata": "https://www.wikidata.org/wiki/Q110017569",
+      "wikidata": "https://www.wikidata.org/wiki/Q104387343",
       "wikipedia": "",
       "website": ""
     },
@@ -26687,6 +26687,12 @@
     {
       "name": "Eugène Chaffanel",
       "wikidata": "https://www.wikidata.org/wiki/Q54313740",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Eugène Chambellan",
+      "wikidata": "https://www.wikidata.org/wiki/Q141896079",
       "wikipedia": "",
       "website": ""
     },
@@ -26928,12 +26934,6 @@
       "name": "Eugène Edouard Salingre",
       "wikidata": "https://www.wikidata.org/wiki/Q110017574",
       "wikipedia": "",
-      "website": ""
-    },
-    {
-      "name": "Eugène Edouard Soulès",
-      "wikidata": "https://www.wikidata.org/wiki/Q22337721",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_%C3%89douard_Soul%C3%A8s",
       "website": ""
     },
     {
@@ -27687,6 +27687,12 @@
       "website": ""
     },
     {
+      "name": "Eugène Édouard Soulès",
+      "wikidata": "https://www.wikidata.org/wiki/Q22337721",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_%C3%89douard_Soul%C3%A8s",
+      "website": ""
+    },
+    {
       "name": "Eugène-Albert Horel",
       "wikidata": "https://www.wikidata.org/wiki/Q28190637",
       "wikipedia": "https://fr.wikipedia.org/wiki/Albert_Horel",
@@ -27750,12 +27756,6 @@
       "name": "Eugène-Philibert Langronne",
       "wikidata": "https://www.wikidata.org/wiki/Q16724406",
       "wikipedia": "",
-      "website": ""
-    },
-    {
-      "name": "Eugène-Pierre Gourdet",
-      "wikidata": "https://www.wikidata.org/wiki/Q78409579",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne-Pierre_Gourdet",
       "website": ""
     },
     {
@@ -28173,7 +28173,7 @@
       "website": ""
     },
     {
-      "name": "Fanny Chéron",
+      "name": "Fanny Cheron",
       "wikidata": "https://www.wikidata.org/wiki/Q63486235",
       "wikipedia": "",
       "website": ""
@@ -31329,7 +31329,7 @@
       "website": ""
     },
     {
-      "name": "François Roëttiers (II)",
+      "name": "François Roëttiers le Jeune",
       "wikidata": "https://www.wikidata.org/wiki/Q55119849",
       "wikipedia": "",
       "website": ""
@@ -33597,6 +33597,12 @@
       "website": ""
     },
     {
+      "name": "Gabriel Gervais Chardin",
+      "wikidata": "https://www.wikidata.org/wiki/Q1489255",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel-Gervais_Chardin",
+      "website": ""
+    },
+    {
       "name": "Gabriel Girodon",
       "wikidata": "https://www.wikidata.org/wiki/Q3093759",
       "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel_Girodon",
@@ -33906,12 +33912,6 @@
       "name": "Gabriel-Germain Joncherie",
       "wikidata": "https://www.wikidata.org/wiki/Q19966740",
       "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel-Germain_Joncherie",
-      "website": ""
-    },
-    {
-      "name": "Gabriel-Gervais Chardin",
-      "wikidata": "https://www.wikidata.org/wiki/Q1489255",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel-Gervais_Chardin",
       "website": ""
     },
     {
@@ -34761,6 +34761,12 @@
       "website": ""
     },
     {
+      "name": "Geneviève Besse",
+      "wikidata": "https://www.wikidata.org/wiki/Q140997355",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_Besse",
+      "website": "https://www.oart.fr/blog/latelier-besse"
+    },
+    {
       "name": "Geneviève Blanchot",
       "wikidata": "https://www.wikidata.org/wiki/Q88228911",
       "wikipedia": "",
@@ -35124,6 +35130,12 @@
       "name": "Georges Ballerat",
       "wikidata": "https://www.wikidata.org/wiki/Q23012783",
       "wikipedia": "https://fr.wikipedia.org/wiki/Georges_Ballerat",
+      "website": ""
+    },
+    {
+      "name": "Georges Ballot",
+      "wikidata": "https://www.wikidata.org/wiki/Q1408338",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Georges-Henri_Ballot",
       "website": ""
     },
     {
@@ -35913,12 +35925,6 @@
       "website": ""
     },
     {
-      "name": "Georges Henri Ballot",
-      "wikidata": "https://www.wikidata.org/wiki/Q1408338",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Georges-Henri_Ballot",
-      "website": ""
-    },
-    {
       "name": "Georges Henri Burdy",
       "wikidata": "https://www.wikidata.org/wiki/Q52155979",
       "wikipedia": "https://fr.wikipedia.org/wiki/Georges_Henri_Burdy",
@@ -36636,6 +36642,12 @@
       "name": "Georges Sartoris",
       "wikidata": "https://www.wikidata.org/wiki/Q130581108",
       "wikipedia": "https://fr.wikipedia.org/wiki/Georges_Sartoris",
+      "website": ""
+    },
+    {
+      "name": "Georges Sauvage",
+      "wikidata": "https://www.wikidata.org/wiki/Q95483914",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Georges_Sauvage",
       "website": ""
     },
     {
@@ -40071,6 +40083,12 @@
       "website": ""
     },
     {
+      "name": "Henri Boccara",
+      "wikidata": "https://www.wikidata.org/wiki/Q110016873",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Henri Bodmer",
       "wikidata": "https://www.wikidata.org/wiki/Q135841175",
       "wikipedia": "",
@@ -41139,6 +41157,12 @@
       "website": ""
     },
     {
+      "name": "Henri Leopold Levy",
+      "wikidata": "https://www.wikidata.org/wiki/Q531662",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Henri-L%C3%A9opold_L%C3%A9vy",
+      "website": ""
+    },
+    {
       "name": "Henri Lerambert",
       "wikidata": "https://www.wikidata.org/wiki/Q15709386",
       "wikipedia": "https://fr.wikipedia.org/wiki/Henri_Lerambert",
@@ -42141,12 +42165,6 @@
       "website": ""
     },
     {
-      "name": "Henri-Léopold Lévy",
-      "wikidata": "https://www.wikidata.org/wiki/Q531662",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Henri-L%C3%A9opold_L%C3%A9vy",
-      "website": ""
-    },
-    {
       "name": "Henri-Marcel Magne",
       "wikidata": "https://www.wikidata.org/wiki/Q181246",
       "wikipedia": "https://fr.wikipedia.org/wiki/Henri-Marcel_Magne",
@@ -43095,12 +43113,6 @@
       "website": ""
     },
     {
-      "name": "Hippolyte Camille Delpy",
-      "wikidata": "https://www.wikidata.org/wiki/Q13472010",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Hippolyte_Camille_Delpy",
-      "website": ""
-    },
-    {
       "name": "Hippolyte Casimir Gourse",
       "wikidata": "https://www.wikidata.org/wiki/Q106170082",
       "wikipedia": "https://fr.wikipedia.org/wiki/Hippolyte_Casimir_Gourse",
@@ -43356,6 +43368,12 @@
       "name": "Hippolyte-Benjamin Adam",
       "wikidata": "https://www.wikidata.org/wiki/Q21454243",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Hippolyte-Camille Delpy",
+      "wikidata": "https://www.wikidata.org/wiki/Q13472010",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Hippolyte_Camille_Delpy",
       "website": ""
     },
     {
@@ -48573,12 +48591,6 @@
       "website": ""
     },
     {
-      "name": "Jean d'Ylen",
-      "wikidata": "https://www.wikidata.org/wiki/Q3175236",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Jean_d%27Ylen",
-      "website": ""
-    },
-    {
       "name": "Jean Da Milano",
       "wikidata": "https://www.wikidata.org/wiki/Q111209565",
       "wikipedia": "https://fr.wikipedia.org/wiki/Jean_Da_Milano",
@@ -49038,6 +49050,12 @@
       "name": "Jean Désiré Bascoulès",
       "wikidata": "https://www.wikidata.org/wiki/Q3171910",
       "wikipedia": "https://fr.wikipedia.org/wiki/Jean_D%C3%A9sir%C3%A9_Bascoul%C3%A8s",
+      "website": ""
+    },
+    {
+      "name": "Jean d’Ylen",
+      "wikidata": "https://www.wikidata.org/wiki/Q3175236",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Jean_d%27Ylen",
       "website": ""
     },
     {
@@ -49800,6 +49818,12 @@
       "name": "Jean Joseph Bastier de Bez",
       "wikidata": "https://www.wikidata.org/wiki/Q97136272",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Jean Joseph Bilfeldt",
+      "wikidata": "https://www.wikidata.org/wiki/Q27508194",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Joseph_Bilfeldt",
       "website": ""
     },
     {
@@ -53625,12 +53649,6 @@
       "website": ""
     },
     {
-      "name": "Jean-Joseph Bilfeldt",
-      "wikidata": "https://www.wikidata.org/wiki/Q27508194",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Joseph_Bilfeldt",
-      "website": ""
-    },
-    {
       "name": "Jean-Joseph Chevalier",
       "wikidata": "https://www.wikidata.org/wiki/Q140367442",
       "wikipedia": "",
@@ -53724,12 +53742,6 @@
       "name": "Jean-Jules-Antoine Lecomte du Nouÿ",
       "wikidata": "https://www.wikidata.org/wiki/Q707904",
       "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Jules-Antoine_Lecomte_du_Nou%C3%BF",
-      "website": ""
-    },
-    {
-      "name": "Jean-Jules-César Laurent",
-      "wikidata": "https://www.wikidata.org/wiki/Q36541371",
-      "wikipedia": "",
       "website": ""
     },
     {
@@ -56577,6 +56589,12 @@
       "website": ""
     },
     {
+      "name": "Joseph de Ruysscher",
+      "wikidata": "https://www.wikidata.org/wiki/Q132744312",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Joseph_de_Ruysscher",
+      "website": ""
+    },
+    {
       "name": "Joseph Delattre",
       "wikidata": "https://www.wikidata.org/wiki/Q3184825",
       "wikipedia": "https://fr.wikipedia.org/wiki/Joseph_Delattre",
@@ -57921,6 +57939,12 @@
       "website": ""
     },
     {
+      "name": "Jules Achille Noël",
+      "wikidata": "https://www.wikidata.org/wiki/Q617906",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Jules_No%C3%ABl_(peintre)",
+      "website": ""
+    },
+    {
       "name": "Jules Adler",
       "wikidata": "https://www.wikidata.org/wiki/Q3188393",
       "wikipedia": "https://fr.wikipedia.org/wiki/Jules_Adler",
@@ -58437,6 +58461,12 @@
       "website": ""
     },
     {
+      "name": "Jules Garnier",
+      "wikidata": "https://www.wikidata.org/wiki/Q1711640",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Jules-Ars%C3%A8ne_Garnier",
+      "website": ""
+    },
+    {
       "name": "Jules Geneste",
       "wikidata": "https://www.wikidata.org/wiki/Q48548254",
       "wikipedia": "",
@@ -58623,12 +58653,6 @@
       "website": ""
     },
     {
-      "name": "Jules Jean François Pérot",
-      "wikidata": "https://www.wikidata.org/wiki/Q3188685",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Jules_Jean_Fran%C3%A7ois_P%C3%A9rot",
-      "website": ""
-    },
-    {
       "name": "Jules Jean Vialle",
       "wikidata": "https://www.wikidata.org/wiki/Q126960615",
       "wikipedia": "",
@@ -58668,6 +58692,12 @@
       "name": "Jules Laurens",
       "wikidata": "https://www.wikidata.org/wiki/Q710139",
       "wikipedia": "https://fr.wikipedia.org/wiki/Jules_Laurens",
+      "website": ""
+    },
+    {
+      "name": "Jules Laurent",
+      "wikidata": "https://www.wikidata.org/wiki/Q36541371",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -58785,12 +58815,6 @@
       "website": ""
     },
     {
-      "name": "Jules Martin",
-      "wikidata": "https://www.wikidata.org/wiki/Q29404268",
-      "wikipedia": "",
-      "website": ""
-    },
-    {
       "name": "Jules Mary",
       "wikidata": "https://www.wikidata.org/wiki/Q104387587",
       "wikipedia": "",
@@ -58872,12 +58896,6 @@
       "name": "Jules Noguès",
       "wikidata": "https://www.wikidata.org/wiki/Q130724078",
       "wikipedia": "",
-      "website": ""
-    },
-    {
-      "name": "Jules Noël",
-      "wikidata": "https://www.wikidata.org/wiki/Q617906",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Jules_No%C3%ABl_(peintre)",
       "website": ""
     },
     {
@@ -59181,12 +59199,6 @@
       "website": ""
     },
     {
-      "name": "Jules-Arsène Garnier",
-      "wikidata": "https://www.wikidata.org/wiki/Q1711640",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Jules-Ars%C3%A8ne_Garnier",
-      "website": ""
-    },
-    {
       "name": "Jules-Auguste-Edmond Savouré",
       "wikidata": "https://www.wikidata.org/wiki/Q114144117",
       "wikipedia": "https://fr.wikipedia.org/wiki/Jules-Auguste-Edmond_Savour%C3%A9",
@@ -59289,6 +59301,12 @@
       "website": ""
     },
     {
+      "name": "Jules-Jean-François Pérot",
+      "wikidata": "https://www.wikidata.org/wiki/Q3188685",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Jules_Jean_Fran%C3%A7ois_P%C3%A9rot",
+      "website": ""
+    },
+    {
       "name": "Jules-Joseph Meynier",
       "wikidata": "https://www.wikidata.org/wiki/Q20991646",
       "wikipedia": "https://fr.wikipedia.org/wiki/Jules-Joseph_Meynier",
@@ -59364,6 +59382,12 @@
       "name": "Jules-Romain Joyant",
       "wikidata": "https://www.wikidata.org/wiki/Q16725958",
       "wikipedia": "https://fr.wikipedia.org/wiki/Jules-Romain_Joyant",
+      "website": ""
+    },
+    {
+      "name": "Jules-Victor-André Martin",
+      "wikidata": "https://www.wikidata.org/wiki/Q29404268",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -61077,6 +61101,12 @@
       "website": ""
     },
     {
+      "name": "Leonard Saurfelt",
+      "wikidata": "https://www.wikidata.org/wiki/Q25995040",
+      "wikipedia": "https://fr.wikipedia.org/wiki/L%C3%A9onard_Saurfelt",
+      "website": ""
+    },
+    {
       "name": "Leonard Schwartz",
       "wikidata": "https://www.wikidata.org/wiki/Q21453598",
       "wikipedia": "",
@@ -61959,6 +61989,12 @@
       "website": ""
     },
     {
+      "name": "Louis Cauvin",
+      "wikidata": "https://www.wikidata.org/wiki/Q26250559",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Cauvin",
+      "website": ""
+    },
+    {
       "name": "Louis Cazals",
       "wikidata": "https://www.wikidata.org/wiki/Q23977968",
       "wikipedia": "",
@@ -62454,12 +62490,6 @@
       "name": "Louis Favre",
       "wikidata": "https://www.wikidata.org/wiki/Q20963450",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Favre_(peintre)",
-      "website": ""
-    },
-    {
-      "name": "Louis Ferdinand Antoni",
-      "wikidata": "https://www.wikidata.org/wiki/Q3261884",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Ferdinand_Antoni",
       "website": ""
     },
     {
@@ -64173,12 +64203,6 @@
       "website": ""
     },
     {
-      "name": "Louis Vincent Fouquet",
-      "wikidata": "https://www.wikidata.org/wiki/Q52149512",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Louis-Vincent_Fouquet",
-      "website": ""
-    },
-    {
       "name": "Louis Vivin",
       "wikidata": "https://www.wikidata.org/wiki/Q1563526",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Vivin",
@@ -64236,12 +64260,6 @@
       "name": "Louis Édouard Fournier",
       "wikidata": "https://www.wikidata.org/wiki/Q535800",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louis_%C3%89douard_Fournier",
-      "website": ""
-    },
-    {
-      "name": "Louis Édouard Isidore Cauvin",
-      "wikidata": "https://www.wikidata.org/wiki/Q26250559",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Cauvin",
       "website": ""
     },
     {
@@ -64449,7 +64467,7 @@
       "website": ""
     },
     {
-      "name": "Louis-Etienne Guémied",
+      "name": "Louis-Etienne Guemied",
       "wikidata": "https://www.wikidata.org/wiki/Q43131073",
       "wikipedia": "",
       "website": ""
@@ -64476,6 +64494,12 @@
       "name": "Louis-Eugène Larivière",
       "wikidata": "https://www.wikidata.org/wiki/Q17566340",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louis-Eug%C3%A8ne_Larivi%C3%A8re",
+      "website": ""
+    },
+    {
+      "name": "Louis-Ferdinand Antoni",
+      "wikidata": "https://www.wikidata.org/wiki/Q3261884",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Ferdinand_Antoni",
       "website": ""
     },
     {
@@ -64911,6 +64935,12 @@
       "website": ""
     },
     {
+      "name": "Louis-Vincent Fouquet",
+      "wikidata": "https://www.wikidata.org/wiki/Q52149512",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Louis-Vincent_Fouquet",
+      "website": ""
+    },
+    {
       "name": "Louis-Édouard Garrido",
       "wikidata": "https://www.wikidata.org/wiki/Q3260927",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louis-%C3%89douard_Garrido",
@@ -65151,12 +65181,6 @@
       "website": ""
     },
     {
-      "name": "Louise Emilie Gallet-Levadé",
-      "wikidata": "https://www.wikidata.org/wiki/Q110017867",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Louise_%C3%89milie_Gallet-Levad%C3%A9",
-      "website": ""
-    },
-    {
       "name": "Louise Eudes de Guimard",
       "wikidata": "https://www.wikidata.org/wiki/Q18636940",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louise_Eudes_de_Guimard",
@@ -65382,6 +65406,12 @@
       "name": "Louise Émilie Félicité Baron-Chatillon",
       "wikidata": "https://www.wikidata.org/wiki/Q133869887",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Louise Émilie Gallet-Levadé",
+      "wikidata": "https://www.wikidata.org/wiki/Q110017867",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Louise_%C3%89milie_Gallet-Levad%C3%A9",
       "website": ""
     },
     {
@@ -67806,12 +67836,6 @@
       "name": "Léonard Sarluis",
       "wikidata": "https://www.wikidata.org/wiki/Q3271541",
       "wikipedia": "https://fr.wikipedia.org/wiki/L%C3%A9onard_Sarluis",
-      "website": ""
-    },
-    {
-      "name": "Léonard Saurfelt",
-      "wikidata": "https://www.wikidata.org/wiki/Q25995040",
-      "wikipedia": "https://fr.wikipedia.org/wiki/L%C3%A9onard_Saurfelt",
       "website": ""
     },
     {
@@ -70845,7 +70869,7 @@
       "website": ""
     },
     {
-      "name": "Marie Lucas Robiquet",
+      "name": "Marie Lucas-Robiquet",
       "wikidata": "https://www.wikidata.org/wiki/Q6762933",
       "wikipedia": "https://fr.wikipedia.org/wiki/Marie_Lucas-Robiquet",
       "website": ""
@@ -72471,7 +72495,7 @@
       "website": ""
     },
     {
-      "name": "Martin Van Maele",
+      "name": "Martin Van Maële",
       "wikidata": "https://www.wikidata.org/wiki/Q1905374",
       "wikipedia": "https://fr.wikipedia.org/wiki/Martin_Van_Maele",
       "website": ""
@@ -73485,12 +73509,6 @@
       "website": ""
     },
     {
-      "name": "Maurice Levis",
-      "wikidata": "https://www.wikidata.org/wiki/Q21458228",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Maurice_L%C3%A9vis",
-      "website": ""
-    },
-    {
       "name": "Maurice Lobre",
       "wikidata": "https://www.wikidata.org/wiki/Q6793308",
       "wikipedia": "https://fr.wikipedia.org/wiki/Maurice_Lobre",
@@ -73542,6 +73560,12 @@
       "name": "Maurice Léonard",
       "wikidata": "https://www.wikidata.org/wiki/Q52825334",
       "wikipedia": "https://fr.wikipedia.org/wiki/Maurice_L%C3%A9onard",
+      "website": ""
+    },
+    {
+      "name": "Maurice Lévis",
+      "wikidata": "https://www.wikidata.org/wiki/Q21458228",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Maurice_L%C3%A9vis",
       "website": ""
     },
     {
@@ -75189,12 +75213,6 @@
       "website": ""
     },
     {
-      "name": "Michel Philibert Genod",
-      "wikidata": "https://www.wikidata.org/wiki/Q3308802",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Michel-Philibert_Genod",
-      "website": ""
-    },
-    {
       "name": "Michel Pierre Hubert Descours",
       "wikidata": "https://www.wikidata.org/wiki/Q21289525",
       "wikipedia": "",
@@ -75522,6 +75540,12 @@
       "name": "Michel-Marie Poulain",
       "wikidata": "https://www.wikidata.org/wiki/Q3308797",
       "wikipedia": "https://fr.wikipedia.org/wiki/Michel-Marie_Poulain",
+      "website": ""
+    },
+    {
+      "name": "Michel-Philibert Genod",
+      "wikidata": "https://www.wikidata.org/wiki/Q3308802",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Michel-Philibert_Genod",
       "website": ""
     },
     {
@@ -76875,12 +76899,6 @@
       "website": ""
     },
     {
-      "name": "Nicolas Bernard Lépicié",
-      "wikidata": "https://www.wikidata.org/wiki/Q2468565",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas-Bernard_L%C3%A9pici%C3%A9",
-      "website": ""
-    },
-    {
       "name": "Nicolas Berthon",
       "wikidata": "https://www.wikidata.org/wiki/Q45284159",
       "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_Berthon",
@@ -77085,12 +77103,6 @@
       "website": ""
     },
     {
-      "name": "Nicolas Eustache Maurin",
-      "wikidata": "https://www.wikidata.org/wiki/Q3339954",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas-Eustache_Maurin",
-      "website": ""
-    },
-    {
       "name": "Nicolas Fouché",
       "wikidata": "https://www.wikidata.org/wiki/Q3340328",
       "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_Fouch%C3%A9",
@@ -77163,15 +77175,15 @@
       "website": ""
     },
     {
-      "name": "Nicolas Huet",
-      "wikidata": "https://www.wikidata.org/wiki/Q3340421",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_Huet_le_Jeune",
-      "website": ""
-    },
-    {
       "name": "Nicolas Huet l'Ancien",
       "wikidata": "https://www.wikidata.org/wiki/Q19549388",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Nicolas Huet le Jeune",
+      "wikidata": "https://www.wikidata.org/wiki/Q3340421",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_Huet_le_Jeune",
       "website": ""
     },
     {
@@ -77505,9 +77517,21 @@
       "website": ""
     },
     {
+      "name": "Nicolas-Bernard Lépicié",
+      "wikidata": "https://www.wikidata.org/wiki/Q2468565",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas-Bernard_L%C3%A9pici%C3%A9",
+      "website": ""
+    },
+    {
       "name": "Nicolas-Didier Boguet",
       "wikidata": "https://www.wikidata.org/wiki/Q7029461",
       "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas-Didier_Boguet",
+      "website": ""
+    },
+    {
+      "name": "Nicolas-Eustache Maurin",
+      "wikidata": "https://www.wikidata.org/wiki/Q3339954",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas-Eustache_Maurin",
       "website": ""
     },
     {
@@ -77849,7 +77873,7 @@
     {
       "name": "Noémie Guillaume-Bocquet",
       "wikidata": "https://www.wikidata.org/wiki/Q117191946",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/No%C3%A9mie_Guillaume-Bocquet",
       "website": ""
     },
     {
@@ -80337,14 +80361,14 @@
       "website": ""
     },
     {
-      "name": "Paul LaCroix",
-      "wikidata": "https://www.wikidata.org/wiki/Q19379458",
+      "name": "Paul Lacroix",
+      "wikidata": "https://www.wikidata.org/wiki/Q21000687",
       "wikipedia": "",
       "website": ""
     },
     {
-      "name": "Paul Lacroix",
-      "wikidata": "https://www.wikidata.org/wiki/Q21000687",
+      "name": "Paul LaCroix",
+      "wikidata": "https://www.wikidata.org/wiki/Q19379458",
       "wikipedia": "",
       "website": ""
     },
@@ -80752,14 +80776,14 @@
     },
     {
       "name": "Paul Pascal",
-      "wikidata": "https://www.wikidata.org/wiki/Q28800290",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Pascal_(peintre_fran%C3%A7ais)",
+      "wikidata": "https://www.wikidata.org/wiki/Q30608003",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Pascal_(peintre_n%C3%A9_en_1867)",
       "website": ""
     },
     {
       "name": "Paul Pascal",
-      "wikidata": "https://www.wikidata.org/wiki/Q30608003",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Pascal_(peintre_n%C3%A9_en_1867)",
+      "wikidata": "https://www.wikidata.org/wiki/Q28800290",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Pascal_(peintre_fran%C3%A7ais)",
       "website": ""
     },
     {
@@ -80902,13 +80926,13 @@
     },
     {
       "name": "Paul Renard",
-      "wikidata": "https://www.wikidata.org/wiki/Q110176352",
+      "wikidata": "https://www.wikidata.org/wiki/Q110084195",
       "wikipedia": "",
       "website": ""
     },
     {
       "name": "Paul Renard",
-      "wikidata": "https://www.wikidata.org/wiki/Q110084195",
+      "wikidata": "https://www.wikidata.org/wiki/Q110176352",
       "wikipedia": "",
       "website": ""
     },
@@ -82983,12 +83007,6 @@
       "website": ""
     },
     {
-      "name": "Pierre Bertrand",
-      "wikidata": "https://www.wikidata.org/wiki/Q52150729",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_Bertrand_(peintre)",
-      "website": ""
-    },
-    {
       "name": "Pierre Bertrand Dandrillon",
       "wikidata": "https://www.wikidata.org/wiki/Q21465030",
       "wikipedia": "",
@@ -83775,12 +83793,6 @@
       "website": ""
     },
     {
-      "name": "Pierre Emmanuel Damoye",
-      "wikidata": "https://www.wikidata.org/wiki/Q7192198",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Emmanuel_Damoye",
-      "website": ""
-    },
-    {
       "name": "Pierre Ernest Ballue",
       "wikidata": "https://www.wikidata.org/wiki/Q18214039",
       "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_Ernest_Ballue",
@@ -83814,6 +83826,12 @@
       "name": "Pierre Eugène Denis",
       "wikidata": "https://www.wikidata.org/wiki/Q106692750",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Pierre Eugène Gourdet",
+      "wikidata": "https://www.wikidata.org/wiki/Q78409579",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne-Pierre_Gourdet",
       "website": ""
     },
     {
@@ -85269,6 +85287,12 @@
       "website": ""
     },
     {
+      "name": "Pierre Philippe Bertrand",
+      "wikidata": "https://www.wikidata.org/wiki/Q52150729",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_Bertrand_(peintre)",
+      "website": ""
+    },
+    {
       "name": "Pierre Pigalle",
       "wikidata": "https://www.wikidata.org/wiki/Q110214073",
       "wikipedia": "",
@@ -85770,6 +85794,12 @@
       "name": "Pierre Vinit",
       "wikidata": "https://www.wikidata.org/wiki/Q110018044",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Pierre Violet",
+      "wikidata": "https://www.wikidata.org/wiki/Q18530661",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_No%C3%ABl_Violet",
       "website": ""
     },
     {
@@ -86550,12 +86580,6 @@
       "name": "Pierre-Nolasque Bergeret",
       "wikidata": "https://www.wikidata.org/wiki/Q3031626",
       "wikipedia": "https://fr.wikipedia.org/wiki/Pierre-Nolasque_Bergeret",
-      "website": ""
-    },
-    {
-      "name": "Pierre-Noël Violet",
-      "wikidata": "https://www.wikidata.org/wiki/Q18530661",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_No%C3%ABl_Violet",
       "website": ""
     },
     {
@@ -90849,7 +90873,7 @@
       "website": ""
     },
     {
-      "name": "Roman Cieślewicz",
+      "name": "Roman Cieslewicz",
       "wikidata": "https://www.wikidata.org/wiki/Q476100",
       "wikipedia": "https://fr.wikipedia.org/wiki/Roman_Cieslewicz",
       "website": ""
@@ -91713,7 +91737,7 @@
       "website": ""
     },
     {
-      "name": "Serge Choubine",
+      "name": "Serge Chubine",
       "wikidata": "https://www.wikidata.org/wiki/Q4185589",
       "wikipedia": "https://fr.wikipedia.org/wiki/Serge_Choubine",
       "website": ""
@@ -92157,12 +92181,6 @@
       "website": ""
     },
     {
-      "name": "Simon Mathurin Lantara",
-      "wikidata": "https://www.wikidata.org/wiki/Q3484366",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Simon-Mathurin_Lantara",
-      "website": ""
-    },
-    {
       "name": "Simon Messagier",
       "wikidata": "https://www.wikidata.org/wiki/Q3484375",
       "wikipedia": "https://fr.wikipedia.org/wiki/Simon_Messagier",
@@ -92232,6 +92250,12 @@
       "name": "Simon-Hyacinthe Blanche",
       "wikidata": "https://www.wikidata.org/wiki/Q101821348",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Simon-Mathurin Lantara",
+      "wikidata": "https://www.wikidata.org/wiki/Q3484366",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Simon-Mathurin_Lantara",
       "website": ""
     },
     {
@@ -92567,7 +92591,7 @@
     {
       "name": "Sophie Fontaine",
       "wikidata": "https://www.wikidata.org/wiki/Q123861468",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Sophie_Fontaine",
       "website": ""
     },
     {
@@ -94059,6 +94083,12 @@
       "website": ""
     },
     {
+      "name": "Théodore Frère",
+      "wikidata": "https://www.wikidata.org/wiki/Q323928",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Charles-Th%C3%A9odore_Fr%C3%A8re",
+      "website": ""
+    },
+    {
       "name": "Théodore Frédéric Salmon",
       "wikidata": "https://www.wikidata.org/wiki/Q3526423",
       "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9odore_Fr%C3%A9d%C3%A9ric_Salmon",
@@ -94233,12 +94263,6 @@
       "website": ""
     },
     {
-      "name": "Théophile Alexandre Steinlen",
-      "wikidata": "https://www.wikidata.org/wiki/Q706041",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9ophile_Alexandre_Steinlen",
-      "website": ""
-    },
-    {
       "name": "Théophile Behaeghel",
       "wikidata": "https://www.wikidata.org/wiki/Q3526623",
       "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9ophile_Behaeghel",
@@ -94278,12 +94302,6 @@
       "name": "Théophile Emmanuel Duverger",
       "wikidata": "https://www.wikidata.org/wiki/Q3277148",
       "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9ophile_Emmanuel_Duverger",
-      "website": ""
-    },
-    {
-      "name": "Théophile Fragonard",
-      "wikidata": "https://www.wikidata.org/wiki/Q52149576",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9ophile_Fragonard",
       "website": ""
     },
     {
@@ -94350,6 +94368,12 @@
       "name": "Théophile Soyer",
       "wikidata": "https://www.wikidata.org/wiki/Q110018138",
       "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9ophile_Soyer",
+      "website": ""
+    },
+    {
+      "name": "Théophile Steinlen",
+      "wikidata": "https://www.wikidata.org/wiki/Q706041",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9ophile_Alexandre_Steinlen",
       "website": ""
     },
     {
@@ -97128,7 +97152,7 @@
       "name": "Yoann Lossel",
       "wikidata": "https://www.wikidata.org/wiki/Q109930994",
       "wikipedia": "https://fr.wikipedia.org/wiki/Yoann_Lossel",
-      "website": "https://fr.yoannlossel.com/"
+      "website": "https://www.yoannlossel.com/"
     },
     {
       "name": "Yochk'o Seffer",
@@ -97498,15 +97522,15 @@
     },
     {
       "name": "Yves-Antoine Ortega",
-      "wikidata": "https://www.wikidata.org/wiki/Q22249485",
-      "wikipedia": "",
-      "website": "https://yaortega.com"
-    },
-    {
-      "name": "Yves-Antoine Ortega",
       "wikidata": "https://www.wikidata.org/wiki/Q26830823",
       "wikipedia": "",
       "website": ""
+    },
+    {
+      "name": "Yves-Antoine Ortega",
+      "wikidata": "https://www.wikidata.org/wiki/Q22249485",
+      "wikipedia": "",
+      "website": "https://yaortega.com"
     },
     {
       "name": "Yves-Jules Fleuri",
@@ -98097,6 +98121,12 @@
       "website": ""
     },
     {
+      "name": "Édouard Charles Lucas",
+      "wikidata": "https://www.wikidata.org/wiki/Q15556367",
+      "wikipedia": "https://fr.wikipedia.org/wiki/E._Charle_Lucas",
+      "website": ""
+    },
+    {
       "name": "Édouard Chimot",
       "wikidata": "https://www.wikidata.org/wiki/Q3579777",
       "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89douard_Chimot",
@@ -98166,6 +98196,12 @@
       "name": "Édouard de Bergevin",
       "wikidata": "https://www.wikidata.org/wiki/Q3580070",
       "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89douard_de_Bergevin",
+      "website": ""
+    },
+    {
+      "name": "Édouard de Mirbeck",
+      "wikidata": "https://www.wikidata.org/wiki/Q141894630",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -98249,6 +98285,12 @@
     {
       "name": "Édouard Febvre",
       "wikidata": "https://www.wikidata.org/wiki/Q130378309",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Édouard Fer",
+      "wikidata": "https://www.wikidata.org/wiki/Q27902922",
       "wikipedia": "",
       "website": ""
     },
@@ -99127,6 +99169,12 @@
       "wikidata": "https://www.wikidata.org/wiki/Q3588005",
       "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89lodie_La_Villette",
       "website": ""
+    },
+    {
+      "name": "Élodie Seguin",
+      "wikidata": "https://www.wikidata.org/wiki/Q126004703",
+      "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89lodie_Seguin",
+      "website": "https://www.galeriewolff.com/artists/Elodie-Seguin"
     },
     {
       "name": "Éloi Firmin Féron",
@@ -100155,6 +100203,12 @@
       "website": ""
     },
     {
+      "name": "Émile Voillard",
+      "wikidata": "https://www.wikidata.org/wiki/Q135703740",
+      "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89mile_Voillard",
+      "website": ""
+    },
+    {
       "name": "Émile Wegelin",
       "wikidata": "https://www.wikidata.org/wiki/Q2702449",
       "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89mile_Wegelin",
@@ -100296,6 +100350,12 @@
       "name": "Émilie Delorme",
       "wikidata": "https://www.wikidata.org/wiki/Q138580908",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Émilie Desjeux",
+      "wikidata": "https://www.wikidata.org/wiki/Q286679",
+      "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89milie_Desjeux",
       "website": ""
     },
     {
